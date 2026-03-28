@@ -1,0 +1,39 @@
+# API Keys & Secrets
+.env
+*.env
+
+# Persönliche Einstellungen
+prefs.json
+
+# Datenbank & Cache
+posts.db
+matches_cache.json
+
+# Generierte Bilder (Output)
+output/
+
+# Hochgeladene Assets (persönliche Logos/Fotos)
+assets/logos/
+assets/opponents/
+assets/teams/
+assets/extra/
+assets/logo.png
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Windows
+*.url
+Thumbs.db
